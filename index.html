@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="icon" type="image/png" href="img's/Logo.png">
+    <title>Prolab</title>
+    <style>
+        
+        @import url(https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css); /*URL icone de cachorro*/
+        @import url(https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Frijole&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap);/*URL minhas fonts*/
+        @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"); /*URL designer icons*/
+    </style>
+
+
+</head>
+
+<!--Comentários-->
+
+<body data-bs-spy="scroll" data-bs-target="#menu"> <!--Identificando as sessões em que o usuário está-->
+
+
+    <div id="topo" class="container">
+        <header class=" d-flex flex-wrap justify-content-center py-3 mb-5" style=" height: 65px;"> 
+             <a href="/" class="d-flex align-items-center mb-6 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"> 
+               
+                 <span class="fs-2 fw-bold" style="font-family: Playfair Display, serif;"><img src="img's/Logo.png" style="height: 40px; width: 50px;">  Prolaboratórios</span> 
+                </a> 
+
+                 <div class="d-flex me-4"> <!--Inicio dos temas-->
+  <ul class="navbar-nav">
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle current-theme" data-bs-toggle="dropdown" href="#" role="button">
+        <i class="bi bi-brightness-high"></i> Tema
+      </a>
+
+      <ul class="dropdown-menu themes-list">
+        <li>
+          <a class="dropdown-item" href="#" data-theme="light">
+            <i class="bi bi-brightness-high"></i> Claro
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="#" data-theme="dark">
+            <i class="bi bi-moon-stars-fill"></i> Escuro
+          </a>
+        </li>
+        <li>
+          <a class="dropdown-item" href="#" data-theme="auto">
+            <i class="bi bi-circle-half"></i> Auto
+          </a>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div> <!--Final dos themas-->
+
+
+                <ul class="nav nav-pills"> 
+                    <li  class="nav-item"><a href="#topo" class="nav-link active" aria-current="page"><i class="bi bi-house-door-fill"></i>
+Home</a></li>
+                    <li class="nav-item"><a href="#servicos" class="nav-link">Serviços</a></li> 
+                    <li class="nav-item"><a href="#precos" class="nav-link">Preços</a></li>
+                    <li class="nav-item"><a href="#FAQ" class="nav-link">FAQs</a></li> 
+                    <li class="nav-item"><a href="#contatos" class="nav-link">Contatos</a></li>
+                </ul>
+        </header>
+
+        <section class="mb-5" style="display: inline-block; margin-top: 50px;"> <!--Apresentação-->
+
+            <div class="row text-center tex-md-start">
+                <div class="col-md-6 mt-5">
+                    <h2 class="fs-5" >Aqui o seu melhor amigo(a) é tratado com todo carinho do mundo</h2>
+                    <h1 class=" display-2 mt-4"  style="font-family: Playfair Display, serif; font-weight: 900;">Clínica Veterinária PROLAB</h1>
+                    <p class="text-muted mt-4">Nossa empresa promove um ambiente de amor e conforto para seu pet. Ao lado dos profissionais mais qualificados do Brasil e que realmente amam o que fazem, seu pet terá conforto e o melhor atendimento possível.
+                    </p>
+                    <a id="btnPrincipal" onclick="alert('Você será redirecionada');" href="@@" target="_blank" class="btn btn-primary mt-5 w-50 p-4 fw-bold">Agendar consulta  <i class="bi bi-arrow-right"></i>
+</a>
+
+                </div>
+            
+
+
+                <div class="col-md-6 mt-1">
+                   <div style="text-align: center;"> <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.6.2/dist/dotlottie-wc.js" type="module"></script>
+<dotlottie-wc class="margin-0 margin-auto  " src="https://lottie.host/37359f87-9ace-438d-a6c6-1bce51b160ae/pBYqWbJb9f.lottie" style="  width:600px; height: 500px;" speed="1" autoplay loop></dotlottie-wc>
+</div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section id="servicos" class="mt-5 mb-5 text-center py-5" > <!--Serviços-->
+            <div class="row my-5">
+                <div class="col-12">
+                    <h2 class="display-5" style="font-family: Playfair Display, serif; font-weight: 600;" >Serviços</h2>
+                </div>
+            </div>
+
+
+            <div class="row"> 
+
+                <div class="col-lg-4 ">
+                    <div class="rounded-circle border shadow " style=" width: 150px; height: 150px; display: inline-block; text-align: center;">
+                    <img src="img's/vacinação.png" style="width: 70px; height: 70px; margin-top: 40px; ">
+                    </div>
+
+                     <h2 class="fw-normal">Vacinação</h2>
+                      <p> Acreditamos que o melhor tratamento para um problema é a prevenção dele. Dito isso, trabalhamos com melhores medicamentos da melhor qualidade, e fornecemos ao seu pet mais de 100 tipos de vacinações diferentes.</p>
+                       <p><a class="btn btn-secondary bg-primary" onclick="acionarBotaoPrincipal()">Agendar consulta »</a></p> 
+                        
+                    
+
+                </div><!-- /.col-lg-4 --> <div class="col-lg-4">
+
+                    <div class="rounded-circle border shadow" style=" width: 150px; height: 150px; display: inline-block; text-align: center;">
+                    <img src="img's/veterinary.png" style="width: 70px; height: 70px; margin-top: 38px;">
+                    </div>
+                   
+                     <h2 class="fw-normal">Atendimento clínico</h2>
+                      <p>Com os melhores profissionais de Salvador, ofertamos o melhor atendimento clinico veterinário que seu pet pode e merece ter, Agende já uma consulta, e mantenha a saúde do seu melhor amigo sempre em dias.</p>
+                       <p><a class="btn btn-secondary bg-primary" onclick="acionarBotaoPrincipal()">Agendar consulta »</a> </p>
+                        
+                   
+                
+                </div><!-- /.col-lg-4 --> <div class="col-lg-4"> 
+
+                    <div class="rounded-circle border shadow" style=" width: 150px; height: 150px; display: inline-block; text-align: center;">
+                    <img src="img's/dog x-ray.png" style="width: 70px; height: 70px; margin-top: 38px;">
+                    </div>
+
+                 <h2 class="fw-normal">Raio-X</h2>
+                  <p>Com matériais e tecnologia de ponta, ofertaremos para o seu pet materiais de ultima geração, tal qual a máquina de Raio-X. Iremos acompanhar o seu pet 100% do tempo em que ele esteja sob nosso atendimento. </p> 
+                  <p> <a class="btn btn-secondary bg-primary" onclick="acionarBotaoPrincipal()">Agendar consulta »</a></p>
+                   
+                
+                </div><!-- /.col-lg-4 --> </div>
+                        
+        </section> 
+
+        <section class="mt-5 mb-5 p-5" id="precos"><!--Preços-->
+
+            <div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+          
+                <h2 class="display-5 mb-5 mt-5"  style="font-family: Playfair Display, serif; font-weight: 600;">Nossos Planos</h2>
+                  <p class="fs-5 text-body-secondary">A <strong>PROLAB</strong> está pronta para te entregar o melhor atendimento e serviços dentro de ofertas que cabem no seu bolso. Navegue agora em preços e condições que te surpreenderão!</p>
+                 </div>
+
+                                 <div class="row row-cols-1 row-cols-md-3 mb-3 text-center"> 
+                                                <div class="col" >
+                                                 <div class="card mb-4 rounded-3 shadow-sm border-primary" style="height: 425px;"> 
+                                                    <div class="card-header py-3 text-bg-primary border-primary"> 
+                                                        <h4 class="my-0 fw-normal">PRO</h4>
+                                                     </div>
+                                                      <div class="card-body">
+                                                         <h1 class="card-title pricing-card-title">R$ 60,00<small class="text-body-secondary fw-light">/mês</small></h1>
+                                                          <ul class="list-unstyled mt-3 mb-5"> 
+                                                            <li>Atendimento clínico sempre que necessário.</li>
+                                                            <li>Exames e consultas periódicas.</li>                                                      
+                                                             <li>Vacinações.</li>
+                                                              <li>Internações.</li>  
+                                                             </ul>
+                                                              <button type="button" class="w-100 btn btn-lg btn-primary mt-5">Eu quero</button>
+                                                             </div>
+                                                             </div>
+                                                             </div>
+
+
+                                  <div class="col">
+                                                 <div class="card mb-4 rounded-3 shadow-sm border-primary"  style="height: 425px;"> 
+                                                    <div class="card-header py-3 text-bg-primary border-primary"> 
+                                                        <h4 class="my-0 fw-normal">FULL</h4>
+                                                     </div>
+                                                      <div class="card-body">
+                                                         <h1 class="card-title pricing-card-title">R$ 85,00<small class="text-body-secondary fw-light">/mês</small></h1>
+                                                          <ul class="list-unstyled mt-3 mb-4"> 
+                                                            <li>Atendimento clínico sempre que necessário.</li>
+                                                            <li>Exames e consultas periódicas.</li>                                                      
+                                                            <li>Emergência para o seu pet.</li>                                                      
+                                                             <li>Vacinações.</li>
+                                                              <li>Internações</li>
+                                                              <li>medicamentos</li>
+                                                             </ul>
+                                                              <button type="button" class="w-100 btn btn-lg btn-primary mt-4">Eu quero</button>
+                                                             </div>
+                                                             </div>
+                                                             </div>
+
+                                              <div class="col">
+                                                 <div class="card mb-4 rounded-3 shadow-sm border-primary"  style="height: 425px;"> 
+                                                    <div class="card-header py-3 text-bg-primary border-primary"> 
+                                                        <h4 class="my-0 fw-normal">MASTER</h4>
+                                                     </div>
+                                                      <div class="card-body">
+                                                         <h1 class="card-title pricing-card-title">R$ 100,00<small class="text-body-secondary fw-light">/mês</small></h1>
+                                                          <ul class="list-unstyled mt-3 mb-1"> 
+                                                           <li>Atendimento clínico sempre que necessário.</li>
+                                                            <li>Exames e consultas periódicas.</li>                                                      
+                                                            <li>Emergência para o seu pet.</li>                                                      
+                                                            <li>Cirurgias.</li>                                                      
+                                                            <li>Fisioterapias.</li>                                                      
+                                                             <li>Vacinações.</li>
+                                                              <li>Internações</li>
+                                                              <li>medicamentos</li>
+                                                             </ul>
+                                                              <button type="button" class="w-100 btn btn-lg btn-primary">Eu quero</button>
+                                                             </div>
+                                                             </div>
+                                                             </div>
+                                                             </div>
+        </section> <!--Fim dos plano-->
+        
+        <section class=" mt-5 p-6" id="FAQ">
+            <div class="row"> <!--Inicio do TITULO-->
+                <div class="cow-12 text-center">
+                        <h2 class="display-5 mb-5" style="font-family: Playfair Display, serif; font-weight: 600;">Perguntas frequentes</h2>
+                    </div>
+            </div><!--Final do TITULO-->
+
+
+            <div class="row mt-3 " > <!-- Inicio do accordion-->
+                <div class="cow-12">
+                     <div class="accordion" id="accordionExample">
+                      <div class="accordion-item">
+                       <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Onde ficamos Localizados?
+                         </button>
+                         </h2>
+                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                        <strong>Nossa empresa está sediada na</strong> Rua(...)
+                        </div>
+                        </div>
+                          </div>
+                         <div class="accordion-item">
+                         <h2 class="accordion-header">
+                         <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        Quais tipos de animais atendemos
+                         </button>
+                         </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                         <div class="accordion-body">
+                         <strong>Atendemos</strong> todos os tipos de animais; Cachorros, gatos, Hamsters, aves etc..
+                         </div>
+                          </div>
+                          </div>
+                          <div class="accordion-item">
+                           <h2 class="accordion-header">
+                           <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        Só posso ser atendido(a) com devido plano?
+                           </button>
+                           </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                             <div class="accordion-body">
+                            <strong>Não.</strong> você não precisa ter um plano para ser um cliente da prolab. Fale com um consultor, e faça um agendamento para o tipo de serviço que você precisa.
+                             </div>
+                            </div>
+                              </div>
+                                </div>
+                </div>
+            </div><!-- Final do accordion-->
+        </section>
+
+        <section id="contatos" class="py-5 my-5" >
+            <div class="row"> <!--Inicio do TITULO-->
+                <div class="cow-12 text-center">
+                        <h2 class="display-5 mb-5" style="font-family: Playfair Display, serif; font-weight: 600;">Contatos</h2>
+                    </div>
+            </div><!--Final do TITULO-->
+
+     
+        <div class="row align-items-md-stretch">
+              <div class="col-md-6 text-center">
+                     <div class="h-100 p-5 bg-body-tertiary border rounded-3">
+                         <h2>Fale conosco</h2>
+                          <p class="p-5">Consultores e inteligência artificial disponíveis para te propor o atendimento que você merece. Nos contate através do e-mail, do número fixo de telefone ou através do whatsap</p>
+                          <p class="mt-4 "><i class="bi bi-telephone-fill"></i> (71) 9 0000-0000</p> 
+                          <p class="mt-4 "><i class="bi bi-envelope-fill"></i> ProlaboratoriosLtda2025@gmail.com</p> 
+                          <p class="mt-4 "><i class="bi bi-instagram"></i> Prolaboratorios.Pet_2025</p> 
+                          <button class="btn btn-success text-light w-75 p-2" type="button">Chamar no whatsapp <i class="bi bi-whatsapp"></i>
+</button> 
+                        </div>
+                     </div>
+
+                 <div class="col-md-6">
+                     <div class="h-100 p-1 bg-body-tertiary border rounded-3 text-center">
+                          <p class="p-5">Endereço 123, centro, cidade Salvador, Bahia.</p>
+
+                          <iframe class="m-0 m-auto" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15551.104158288676!2d-38.48481949999999!3d-12.9861715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71604b2c3766005%3A0x46e00bb791872aee!2sBrotas%2C%20Salvador%20-%20BA%2C%2040301-155!5e0!3m2!1spt-BR!2sbr!4v1754167257554!5m2!1spt-BR!2sbr"
+                           width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                           
+                        </div>
+                     </div> 
+                    </div>
+            
+        </section> <!--Fim da sessão contatos-->
+
+        <footer class="mt-5 p-4"> 
+            <ul class="nav justify-content-center border-bottom pb-3 mb-3 border">
+                 <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+                  <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Serviços</a></li>
+                   <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Preços</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> 
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Contatos</a></li>
+                 </ul>
+                  <p class="text-center text-body-secondary ms-5    ">© 2025 Clinica veterinaria - Prolaboratórios, Inc</p>
+                 </footer>
+        
+
+
+
+                
+
+
+
+
+    </div>
+
+    
+    <script>
+
+//Adicionando os themes
+         document.addEventListener('DOMContentLoaded', () => {
+    const themeItems = document.querySelectorAll('.dropdown-item[data-theme]');
+    const htmlElement = document.documentElement; // <html>
+
+    themeItems.forEach(item => {
+      item.addEventListener('click', function (event) {
+        event.preventDefault(); // evita o scroll pro topo
+        const theme = this.getAttribute('data-theme');
+
+        // Altera o atributo data-bs-theme no <html>
+        htmlElement.setAttribute('data-bs-theme', theme);
+
+        // Atualiza o botão principal com ícone e texto
+        const currentThemeBtn = document.querySelector('.current-theme');
+        if (currentThemeBtn) {
+          const icon = this.querySelector('i')?.outerHTML || '';
+          const text = this.textContent.trim();
+          currentThemeBtn.innerHTML = `${icon} ${text}`;
+        }
+      });
+    });
+  });
+
+
+
+        //Acionando a função click do agendamento
+        function acionarBotaoPrincipal(){
+            document.getElementById('btnPrincipal').click();
+
+        }
+
+    </script>
+    <script src="script/bootstrap.bundle.min.js"></script>
+</body>
+</html>
